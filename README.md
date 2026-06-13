@@ -103,3 +103,15 @@ host/         Python UART tools and protocol documentation
 link.ld       Linker script
 Makefile      Build configuration
 ```
+
+
+
+to use src and inc folders with clangd
+
+```bash
+pip install compiledb
+
+compiledb make
+```
+
+this generates the required compile_commands.json folder
